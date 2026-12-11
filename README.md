@@ -6,7 +6,8 @@ Focusing on **ROS 2 system integration, Gazebo/MoveIt 2 simulation verification,
 > Seeking a **Robotics / Mechatronics Internship starting April 2027** (system integration, simulation validation, control debugging, embedded systems).
 
 - Website: [jiajun-shen.github.io](https://jiajun-shen.github.io/)
-- Contact: [shenjj2003@163.com](mailto:shenjj2003@163.com)
+- LinkedIn: [linkedin.com/in/jiajun-shen2003](https://www.linkedin.com/in/jiajun-shen2003)
+- Contact: [jiajun.shen@esme.fr](mailto:jiajun.shen@esme.fr)
 
 ## Public Projects
 
