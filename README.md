@@ -1,25 +1,28 @@
-# Jiajun Shen · Physical AI & World Models
+# Jiajun Shen
 
-I am building and studying intelligent systems that can **perceive, predict, plan, and act in the physical world**.
+Mechatronics & Robotics student at **ESME (Paris)** (B.Eng. in Mechanical Engineering, Shanghai University).  
+Focusing on **ROS 2 system integration, Gazebo/MoveIt 2 simulation verification, control modeling, and embedded hardware prototyping**.
 
-## Focus
+> Seeking a **Robotics / Mechatronics Internship starting April 2027** (system integration, simulation validation, control debugging, embedded systems).
 
-- Physical AI & embodied intelligence
-- World models, simulation, and robot learning
-- Vision-language-action (VLA) systems
-- ROS 2, Gazebo, perception, motion planning, and robot manipulation
+- Website: [jiajun-shen.github.io](https://jiajun-shen.github.io/)
+- Contact: [shenjj2003@163.com](mailto:shenjj2003@163.com)
 
-## Current work
+## Public Projects
 
-- [**Physical-AI-Robot-Lab**](https://github.com/jiajun-shen/Physical-AI-Robot-Lab) — an ABB IRB1200 virtual robot laboratory built around ROS 2, Gazebo, MoveIt, RGB-D perception, and task-oriented execution.
-- [**Physical AI learning journal**](https://github.com/jiajun-shen/Physical-AI-Robot-Lab/tree/main/learning/physical-ai) — curated learning notes on world models, VLA, robot foundation models, datasets, and benchmarks.
+- [**Physical-AI-Robot-Lab**](https://github.com/jiajun-shen/Physical-AI-Robot-Lab) — ABB IRB1200-5/0.9 virtual lab on ROS 2 Jazzy, Gazebo Harmonic, `ros2_control` (JTC/JSB with command limiters), and MoveIt 2 headless motion planning & collision-checking verification.
+- [**ros2-intelligent-manipulator**](https://github.com/jiajun-shen/ros2-intelligent-manipulator) — Versioned manipulator project starting from a tested Python 2R planar kinematics & constrained analytic IK interactive simulator (`pytest` + `ruff`).
+- [**jiajun-shen.github.io**](https://github.com/jiajun-shen/jiajun-shen.github.io) — Personal portfolio website (static HTML/CSS/JS).
+
+## Core Toolkit
+
+- **Robotics & Simulation:** ROS 2 (Jazzy), Gazebo Harmonic, MoveIt 2, `ros2_control`, MATLAB / Simulink / Simscape
+- **CAD & Electronics:** SolidWorks, CATIA, EasyEDA, LTspice
+- **Programming & Embedded:** Python, C, Raspberry Pi, Arduino
 
 ---
 
-### 中文
+### 中文简介
 
-我正在学习和构建能够在真实物理世界中**感知、预测、规划并执行动作**的智能系统。
-
-当前关注方向包括：**Physical AI、World Models、具身智能、视觉语言动作模型（VLA）、机器人学习、ROS 2、Gazebo 与智能操作**。
-
-> Building toward reliable embodied agents that learn from data and reason about the physical world.
+**沈家骏**，上海大学机械工程本科，现于巴黎 **ESME** 攻读机电一体化方向，关注 **ROS 2 系统集成、Gazebo / MoveIt 2 仿真验证、控制建模与嵌入式硬件原型**。  
+正在寻找 **2027 年 4 月开始的机器人 / 机电一体化实习**（偏向系统集成、控制调试、嵌入式与仿真验证）。
