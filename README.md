@@ -1,7 +1,8 @@
 # Jiajun Shen
 
 Mechatronics & Robotics student at **ESME (Paris)** (B.Eng. in Mechanical Engineering, Shanghai University).  
-Focusing on **ROS 2 system integration, Gazebo/MoveIt 2 simulation verification, control modeling, and embedded hardware prototyping**.
+Focusing on **ROS 2 system integration, Gazebo/MoveIt 2 simulation verification, control modeling, and embedded hardware prototyping**.  
+Long-term direction: transitioning from mechatronics and classical robotics toward Physical AI and robot learning, building foundational PyTorch implementations and C++ ROS 2 modules in preparation for graduate research in CS / Robotics.
 
 > Seeking a **Robotics / Mechatronics Internship starting April 2027** (system integration, simulation validation, control debugging, embedded systems).
 
